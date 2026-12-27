@@ -1110,3 +1110,80 @@ footer {
     background-color: #963e5b;
     transform: scale(1.05);
 }
+
+/* Homepage Band Pictures */
+
+.homepage-photos {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 15px;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+.homepage-photos img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
+/* Upcoming Music Teaser */
+
+.music-teaser {
+    max-width: 900px;
+    margin: 40px auto 60px;
+    padding: 30px 20px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+}
+
+.music-teaser h2 {
+    font-size: 2rem;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.music-teaser h3 {
+    font-size: 1.2rem;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.music-teaser audio {
+    width: 100%;
+    max-width: 650px;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 768px) {
+    .homepage-photos {
+        gap: 8px;
+        margin: 20px auto;
+    }
+
+    .homepage-photos img {
+        height: 250px;
+        border-radius: 6px;
+    }
+
+    .music-teaser {
+        margin: 25px auto 40px;
+        padding: 20px 15px;
+    }
+
+    .music-teaser h2 {
+        font-size: 1.4rem;
+        letter-spacing: 2px;
+    }
+
+    .music-teaser h3 {
+        font-size: 1rem;
+    }
+}
+
+
