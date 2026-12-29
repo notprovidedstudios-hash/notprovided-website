@@ -1190,3 +1190,47 @@ footer {
 }
 
 
+/* Upcoming Music Preview Layout */
+
+.teaser-layout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    max-width: 800px;
+    margin: 25px auto;
+}
+
+.music-teaser .teaser-cover {
+    width: 220px;
+    max-width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.teaser-info {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+}
+
+.teaser-info audio {
+    width: 100%;
+    margin-top: 15px;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+    .teaser-layout {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .teaser-info {
+        width: 100%;
+    }
+}
+
